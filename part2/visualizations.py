@@ -272,7 +272,7 @@ def plot_officeholder_knowledge(data, period='year', show=True):
 # Register command-line plot names and their corresponding Python functions.
 PLOTS = {'ideology': plot_ideology, 'partisanship': plot_partisanship,
          'knowledge': plot_knowledge, 'heatmap': plot_knowledge_heatmap,
-         'git': plot_officeholder_knowledge}
+         'officeholders': plot_officeholder_knowledge}
 
 
 # Command-line entry point: choose a plot, grouping period, and optional save directory.
