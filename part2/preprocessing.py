@@ -248,9 +248,9 @@ def preprocess(codebook_path, raw_dir, allow_proposed=False):
 # Command-line entry point: configure paths, run preprocessing, and write the output CSVs.
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--codebook',default='data/master_codebook.csv')
-    parser.add_argument('--raw-dir',default='data/raw')
-    parser.add_argument('--output',default='data/master_data.csv')
+    parser.add_argument('--codebook',default='part2/data/master_question_codebook.xlsx')
+    parser.add_argument('--raw-dir',default='part2/data/cleaned_raw')
+    parser.add_argument('--output',default='part2/data/master_data.csv')
     parser.add_argument('--allow-proposed',action='store_true',help='Testing only: use old provisional keys')
     # Read any path overrides supplied by the user in the terminal.
     args = parser.parse_args()

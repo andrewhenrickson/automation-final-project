@@ -7,11 +7,11 @@ from src.reports import make_reports
 # PASTE YOUR FILE PATHS HERE
 # ===================================================
 
-ROSTER_FILE = "/Users/marisamacdonald/Desktop/repos/automation-final-project/Datasets/Rosters/Omnibus F26 Rosters.xlsx"
+ROSTER_FILE = "part1/Rosters/Omnibus F26 Rosters.xlsx"
 
-DISTRIBUTION_FILE = "/Users/marisamacdonald/Desktop/repos/automation-final-project/Distribution/Distribution_history_2026-11-16T14-38-58-288Z.csv"
+DISTRIBUTION_FILE = "part1/Distribution/Distribution_history_2026-12-01T15-17-08-717Z.csv"
 
-OUTPUT_FOLDER = "/Users/marisamacdonald/Desktop/repos/automation-final-project/Output Lists"
+OUTPUT_FOLDER = "part1/Output Lists"
 
 # ===================================================
 

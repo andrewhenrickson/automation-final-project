@@ -119,7 +119,6 @@ def plot_ideology(data, period='year', show=True):
     # Place the category legend below the plotting area.
     ax.legend(loc='upper center', bbox_to_anchor=(.5, -.12), ncol=4, frameon=False, fontsize=9)
     fig.tight_layout(rect=(0, .04, 1, 1))
-    _note(fig, 'Missing and unrecognized ideology responses are excluded; same-year surveys are pooled when grouping by year.')
     return _finish(fig, show)
 
 
@@ -185,7 +184,6 @@ def plot_partisanship(data, period='year', show=True):
     ax.add_artist(party_legend)
     ax.legend(handles=[Patch(facecolor='#555555', alpha=a, label=l) for a,l in [( .30,'Strong'),(.14,'Not so strong'),(.06,'Strength unspecified')]], loc='upper right', frameon=False, title='Blue/red shading')
     fig.tight_layout(rect=(0,.07,1,1))
-    _note(fig, 'Other party identifiers are included in the denominator but not plotted. Blue/red shaded areas may overlap; each is a share of all valid party responses.')
     return _finish(fig, show)
 
 
@@ -209,7 +207,6 @@ def plot_knowledge(data, period='year', show=True):
     ax.set(ylim=(0,5), yticks=range(6), ylabel='Mean number correct (out of 5)', title='General political knowledge over time')
     ax.set_xticklabels([f'{_label(p,period)}\nn={n.loc[p]}' for p in periods], rotation=45, ha='right')
     fig.tight_layout(rect=(0,.05,1,1))
-    _note(fig, 'Only respondents with valid grades on all five general knowledge questions contribute. Unavailable years remain missing.')
     return _finish(fig, show)
 
 
@@ -237,7 +234,6 @@ def plot_knowledge_heatmap(data, period='year', show=True):
     fig.colorbar(image, ax=ax, label='Percent correct')
     ax.set_title('Political knowledge by individual question')
     fig.tight_layout(rect=(0,.05,1,1))
-    _note(fig, 'Each cell uses respondents with valid grades for that item. Gray cells indicate no graded answers, not zero percent correct.')
     return _finish(fig, show)
 
 
@@ -260,12 +256,13 @@ def plot_officeholder_knowledge(data, period='year', show=True):
         ax.set_title(label)
         # Use the same fixed 0–100 percent axis for every office.
         ax.set(ylim=(0,100), yticks=[0,25,50,75,100], ylabel='Percent correct')
+        ax.tick_params(axis='x', labelbottom=True)
+        ax.tick_params(axis='y', labelbottom=True)
         ax.set_xticklabels([_label(p, period) for p in periods], rotation=45, ha='right')
         if means.isna().all():
             ax.text(.5,.5,'No graded responses', transform=ax.transAxes, ha='center')
     fig.suptitle('Knowledge of political officeholders over time', fontsize=15)
     fig.tight_layout(rect=(0,.05,1,.96))
-    _note(fig, 'Each office uses its own valid graded responses. Missing observations break lines; the officeholder being tested may change over time.')
     return _finish(fig, show)
 
 
@@ -279,7 +276,7 @@ PLOTS = {'ideology': plot_ideology, 'partisanship': plot_partisanship,
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('plot', choices=list(PLOTS)+['all'])
-    parser.add_argument("--data", default="data/master_data.csv")
+    parser.add_argument("--data", default="part2/data/master_data.csv")
     parser.add_argument('--period', choices=['year','survey_period'], default='year')
     parser.add_argument('--save-dir', help='Save PNGs instead of opening plot windows')
     args = parser.parse_args()
