@@ -1,0 +1,342 @@
+filename,variable,issue,count
+omnibus_fall_2013.csv,ideology,nonblank responses not coded,1
+omnibus_fall_2013.csv,party,nonblank responses not coded,0
+omnibus_fall_2013.csv,dem_strength,nonblank responses not coded,0
+omnibus_fall_2013.csv,rep_strength,nonblank responses not coded,0
+omnibus_fall_2013.csv,independent_lean,nonblank responses not coded,0
+omnibus_fall_2013.csv,gender,unmapped,0
+omnibus_fall_2013.csv,race,nonblank responses not coded,0
+omnibus_fall_2013.csv,knowledge_pres_terms,nonblank responses not coded,0
+omnibus_fall_2013.csv,knowledge_deficit,nonblank responses not coded,0
+omnibus_fall_2013.csv,knowledge_senate_term,nonblank responses not coded,0
+omnibus_fall_2013.csv,knowledge_medicare,nonblank responses not coded,0
+omnibus_fall_2013.csv,knowledge_spending,nonblank responses not coded,0
+omnibus_fall_2013.csv,income,nonblank responses not coded,24
+omnibus_fall_2014.csv,ideology,nonblank responses not coded,4
+omnibus_fall_2014.csv,party,nonblank responses not coded,0
+omnibus_fall_2014.csv,dem_strength,nonblank responses not coded,0
+omnibus_fall_2014.csv,rep_strength,nonblank responses not coded,0
+omnibus_fall_2014.csv,independent_lean,nonblank responses not coded,0
+omnibus_fall_2014.csv,gender,nonblank responses not coded,0
+omnibus_fall_2014.csv,race,nonblank responses not coded,0
+omnibus_fall_2014.csv,knowledge_pres_terms,nonblank responses not coded,0
+omnibus_fall_2014.csv,knowledge_deficit,nonblank responses not coded,0
+omnibus_fall_2014.csv,knowledge_senate_term,nonblank responses not coded,0
+omnibus_fall_2014.csv,knowledge_medicare,nonblank responses not coded,0
+omnibus_fall_2014.csv,knowledge_spending,nonblank responses not coded,0
+omnibus_fall_2014.csv,knowledge_vp,nonblank responses not coded,0
+omnibus_fall_2014.csv,knowledge_pm,nonblank responses not coded,0
+omnibus_fall_2014.csv,knowledge_cj,nonblank responses not coded,0
+omnibus_fall_2014.csv,knowledge_speaker,nonblank responses not coded,0
+omnibus_fall_2014.csv,campus_org,nonblank responses not coded,0
+omnibus_fall_2014.csv,campaign,nonblank responses not coded,0
+omnibus_fall_2014.csv,income,nonblank responses not coded,45
+omnibus_fall_2015.csv,ideology,nonblank responses not coded,7
+omnibus_fall_2015.csv,party,nonblank responses not coded,0
+omnibus_fall_2015.csv,dem_strength,nonblank responses not coded,0
+omnibus_fall_2015.csv,rep_strength,nonblank responses not coded,0
+omnibus_fall_2015.csv,independent_lean,nonblank responses not coded,0
+omnibus_fall_2015.csv,gender,nonblank responses not coded,0
+omnibus_fall_2015.csv,race,nonblank responses not coded,0
+omnibus_fall_2015.csv,knowledge_pres_terms,nonblank responses not coded,0
+omnibus_fall_2015.csv,knowledge_deficit,nonblank responses not coded,0
+omnibus_fall_2015.csv,knowledge_senate_term,nonblank responses not coded,0
+omnibus_fall_2015.csv,knowledge_medicare,nonblank responses not coded,0
+omnibus_fall_2015.csv,knowledge_spending,nonblank responses not coded,0
+omnibus_fall_2015.csv,knowledge_vp,nonblank responses not coded,0
+omnibus_fall_2015.csv,knowledge_pm,nonblank responses not coded,0
+omnibus_fall_2015.csv,knowledge_cj,nonblank responses not coded,0
+omnibus_fall_2015.csv,knowledge_speaker,nonblank responses not coded,0
+omnibus_fall_2015.csv,campus_org,nonblank responses not coded,0
+omnibus_fall_2015.csv,campaign,nonblank responses not coded,0
+omnibus_fall_2015.csv,income,nonblank responses not coded,0
+omnibus_fall_2016.csv,ideology,nonblank responses not coded,0
+omnibus_fall_2016.csv,party,unmapped,0
+omnibus_fall_2016.csv,dem_strength,unmapped,0
+omnibus_fall_2016.csv,rep_strength,unmapped,0
+omnibus_fall_2016.csv,independent_lean,unmapped,0
+omnibus_fall_2016.csv,gender,nonblank responses not coded,0
+omnibus_fall_2016.csv,race,nonblank responses not coded,0
+omnibus_fall_2016.csv,knowledge_pres_terms,nonblank responses not coded,0
+omnibus_fall_2016.csv,knowledge_deficit,nonblank responses not coded,0
+omnibus_fall_2016.csv,knowledge_senate_term,nonblank responses not coded,0
+omnibus_fall_2016.csv,knowledge_medicare,nonblank responses not coded,0
+omnibus_fall_2016.csv,knowledge_spending,nonblank responses not coded,0
+omnibus_fall_2016.csv,knowledge_vp,nonblank responses not coded,0
+omnibus_fall_2016.csv,knowledge_pm,nonblank responses not coded,0
+omnibus_fall_2016.csv,knowledge_cj,nonblank responses not coded,0
+omnibus_fall_2016.csv,knowledge_speaker,nonblank responses not coded,0
+omnibus_fall_2016.csv,campus_org,nonblank responses not coded,0
+omnibus_fall_2016.csv,campaign,nonblank responses not coded,0
+omnibus_fall_2016.csv,income,nonblank responses not coded,0
+omnibus_fall_2017.csv,ideology,nonblank responses not coded,6
+omnibus_fall_2017.csv,party,nonblank responses not coded,0
+omnibus_fall_2017.csv,dem_strength,nonblank responses not coded,0
+omnibus_fall_2017.csv,rep_strength,nonblank responses not coded,0
+omnibus_fall_2017.csv,independent_lean,nonblank responses not coded,0
+omnibus_fall_2017.csv,gender,nonblank responses not coded,0
+omnibus_fall_2017.csv,race,nonblank responses not coded,0
+omnibus_fall_2017.csv,knowledge_pres_terms,nonblank responses not coded,0
+omnibus_fall_2017.csv,knowledge_deficit,nonblank responses not coded,0
+omnibus_fall_2017.csv,knowledge_senate_term,nonblank responses not coded,0
+omnibus_fall_2017.csv,knowledge_medicare,nonblank responses not coded,0
+omnibus_fall_2017.csv,knowledge_spending,nonblank responses not coded,0
+omnibus_fall_2017.csv,knowledge_vp,nonblank responses not coded,0
+omnibus_fall_2017.csv,knowledge_pm,nonblank responses not coded,0
+omnibus_fall_2017.csv,knowledge_cj,nonblank responses not coded,0
+omnibus_fall_2017.csv,knowledge_speaker,nonblank responses not coded,0
+omnibus_fall_2017.csv,campus_org,nonblank responses not coded,0
+omnibus_fall_2017.csv,campaign,nonblank responses not coded,0
+omnibus_fall_2017.csv,income,nonblank responses not coded,0
+omnibus_fall_2019.csv,ideology,nonblank responses not coded,3
+omnibus_fall_2019.csv,party,nonblank responses not coded,0
+omnibus_fall_2019.csv,dem_strength,nonblank responses not coded,0
+omnibus_fall_2019.csv,rep_strength,nonblank responses not coded,0
+omnibus_fall_2019.csv,independent_lean,nonblank responses not coded,0
+omnibus_fall_2019.csv,gender,nonblank responses not coded,0
+omnibus_fall_2019.csv,race,nonblank responses not coded,0
+omnibus_fall_2019.csv,knowledge_pres_terms,nonblank responses not coded,0
+omnibus_fall_2019.csv,knowledge_deficit,nonblank responses not coded,0
+omnibus_fall_2019.csv,knowledge_senate_term,nonblank responses not coded,0
+omnibus_fall_2019.csv,knowledge_medicare,nonblank responses not coded,0
+omnibus_fall_2019.csv,knowledge_spending,nonblank responses not coded,0
+omnibus_fall_2019.csv,knowledge_vp,nonblank responses not coded,0
+omnibus_fall_2019.csv,knowledge_pm,nonblank responses not coded,0
+omnibus_fall_2019.csv,knowledge_cj,nonblank responses not coded,0
+omnibus_fall_2019.csv,knowledge_speaker,nonblank responses not coded,0
+omnibus_fall_2019.csv,campus_org,nonblank responses not coded,0
+omnibus_fall_2019.csv,campaign,nonblank responses not coded,0
+omnibus_fall_2019.csv,income,nonblank responses not coded,0
+omnibus_2020.csv,ideology,nonblank responses not coded,5
+omnibus_2020.csv,party,nonblank responses not coded,0
+omnibus_2020.csv,dem_strength,nonblank responses not coded,0
+omnibus_2020.csv,rep_strength,nonblank responses not coded,0
+omnibus_2020.csv,independent_lean,nonblank responses not coded,0
+omnibus_2020.csv,gender,unmapped,0
+omnibus_2020.csv,race,unmapped,0
+omnibus_2020.csv,knowledge_pres_terms,nonblank responses not coded,0
+omnibus_2020.csv,knowledge_deficit,nonblank responses not coded,0
+omnibus_2020.csv,knowledge_senate_term,nonblank responses not coded,0
+omnibus_2020.csv,knowledge_medicare,nonblank responses not coded,0
+omnibus_2020.csv,knowledge_spending,nonblank responses not coded,0
+omnibus_2020.csv,knowledge_vp,nonblank responses not coded,0
+omnibus_2020.csv,knowledge_pm,nonblank responses not coded,0
+omnibus_2020.csv,knowledge_cj,nonblank responses not coded,0
+omnibus_2020.csv,knowledge_speaker,nonblank responses not coded,0
+omnibus_2020.csv,campus_org,nonblank responses not coded,0
+omnibus_2020.csv,campaign,nonblank responses not coded,0
+omnibus_2020.csv,income,nonblank responses not coded,0
+omnibus_2021.csv,ideology,unmapped,0
+omnibus_2021.csv,party,nonblank responses not coded,0
+omnibus_2021.csv,dem_strength,nonblank responses not coded,0
+omnibus_2021.csv,rep_strength,nonblank responses not coded,0
+omnibus_2021.csv,independent_lean,nonblank responses not coded,0
+omnibus_2021.csv,gender,nonblank responses not coded,0
+omnibus_2021.csv,race,nonblank responses not coded,0
+omnibus_2021.csv,knowledge_pres_terms,nonblank responses not coded,0
+omnibus_2021.csv,knowledge_deficit,nonblank responses not coded,0
+omnibus_2021.csv,knowledge_senate_term,nonblank responses not coded,0
+omnibus_2021.csv,knowledge_medicare,nonblank responses not coded,0
+omnibus_2021.csv,knowledge_spending,nonblank responses not coded,0
+omnibus_2021.csv,knowledge_vp,nonblank responses not coded,0
+omnibus_2021.csv,knowledge_pm,nonblank responses not coded,0
+omnibus_2021.csv,knowledge_cj,nonblank responses not coded,0
+omnibus_2021.csv,knowledge_speaker,nonblank responses not coded,0
+omnibus_2021.csv,campus_org,nonblank responses not coded,0
+omnibus_2021.csv,campaign,nonblank responses not coded,0
+omnibus_2021.csv,income,unmapped,0
+omnibus_fall_2025.csv,ideology,nonblank responses not coded,3
+omnibus_fall_2025.csv,party,nonblank responses not coded,0
+omnibus_fall_2025.csv,dem_strength,unmapped,0
+omnibus_fall_2025.csv,rep_strength,unmapped,0
+omnibus_fall_2025.csv,independent_lean,nonblank responses not coded,0
+omnibus_fall_2025.csv,gender,nonblank responses not coded,0
+omnibus_fall_2025.csv,race,nonblank responses not coded,0
+omnibus_fall_2025.csv,knowledge_pres_terms,nonblank responses not coded,0
+omnibus_fall_2025.csv,knowledge_deficit,nonblank responses not coded,0
+omnibus_fall_2025.csv,knowledge_senate_term,nonblank responses not coded,0
+omnibus_fall_2025.csv,knowledge_medicare,nonblank responses not coded,0
+omnibus_fall_2025.csv,knowledge_spending,nonblank responses not coded,0
+omnibus_fall_2025.csv,knowledge_vp,nonblank responses not coded,0
+omnibus_fall_2025.csv,knowledge_pm,nonblank responses not coded,0
+omnibus_fall_2025.csv,knowledge_cj,nonblank responses not coded,0
+omnibus_fall_2025.csv,knowledge_speaker,nonblank responses not coded,0
+omnibus_fall_2025.csv,campus_org,nonblank responses not coded,0
+omnibus_fall_2025.csv,campaign_2020,nonblank responses not coded,0
+omnibus_fall_2025.csv,campaign_2022,nonblank responses not coded,0
+omnibus_fall_2025.csv,campaign_2024,nonblank responses not coded,0
+omnibus_fall_2025.csv,income,nonblank responses not coded,0
+omnibus_fall_2013.csv,ideology,Question ID matched dynamically to column 1,0
+omnibus_fall_2013.csv,party,Question ID matched dynamically to column 2,0
+omnibus_fall_2013.csv,dem_strength,Question ID matched dynamically to column 4,0
+omnibus_fall_2013.csv,rep_strength,Question ID matched dynamically to column 5,0
+omnibus_fall_2013.csv,independent_lean,Question ID matched dynamically to column 6,0
+omnibus_fall_2013.csv,gender,Question removed or unavailable,0
+omnibus_fall_2013.csv,race,Question ID matched dynamically to column 10,0
+omnibus_fall_2013.csv,knowledge_pres_terms,Question ID matched dynamically to column 12,0
+omnibus_fall_2013.csv,knowledge_deficit,Question ID matched dynamically to column 13,0
+omnibus_fall_2013.csv,knowledge_senate_term,Question ID matched dynamically to column 14,0
+omnibus_fall_2013.csv,knowledge_medicare,Question ID matched dynamically to column 15,0
+omnibus_fall_2013.csv,knowledge_spending,Question ID matched dynamically to column 16,0
+omnibus_fall_2013.csv,income,Question ID matched dynamically to column 9,0
+omnibus_2014.csv,,Dataset not uploaded yet; skipped,0
+omnibus_fall_2014.csv,ideology,Question ID matched dynamically to column 204,0
+omnibus_fall_2014.csv,party,Question ID matched dynamically to column 1,0
+omnibus_fall_2014.csv,dem_strength,Question ID matched dynamically to column 3,0
+omnibus_fall_2014.csv,rep_strength,Question ID matched dynamically to column 3,0
+omnibus_fall_2014.csv,independent_lean,Unique retained question Q4 at column 2; another occurrence was removed; verify question wording,0
+omnibus_fall_2014.csv,independent_lean,Question ID matched dynamically to column 2,0
+omnibus_fall_2014.csv,gender,Question ID matched dynamically to column 201,0
+omnibus_fall_2014.csv,race,Question ID matched dynamically to column 199,0
+omnibus_fall_2014.csv,knowledge_pres_terms,Question ID matched dynamically to column 42,0
+omnibus_fall_2014.csv,knowledge_deficit,Question ID matched dynamically to column 43,0
+omnibus_fall_2014.csv,knowledge_senate_term,Question ID matched dynamically to column 44,0
+omnibus_fall_2014.csv,knowledge_medicare,Question ID matched dynamically to column 45,0
+omnibus_fall_2014.csv,knowledge_spending,Question ID matched dynamically to column 46,0
+omnibus_fall_2014.csv,knowledge_vp,Question ID matched dynamically to column 47,0
+omnibus_fall_2014.csv,knowledge_pm,Question ID matched dynamically to column 48,0
+omnibus_fall_2014.csv,knowledge_cj,Question ID matched dynamically to column 49,0
+omnibus_fall_2014.csv,knowledge_speaker,Question ID matched dynamically to column 50,0
+omnibus_fall_2014.csv,campus_org,Question ID matched dynamically to column 40,0
+omnibus_fall_2014.csv,campaign,Question ID matched dynamically to column 39,0
+omnibus_fall_2014.csv,income,Question ID matched dynamically to column 205,0
+omnibus_fall_2015.csv,ideology,Question ID matched dynamically to column 74,0
+omnibus_fall_2015.csv,party,Question ID matched dynamically to column 7,0
+omnibus_fall_2015.csv,dem_strength,Question ID matched dynamically to column 9,0
+omnibus_fall_2015.csv,rep_strength,Question ID matched dynamically to column 9,0
+omnibus_fall_2015.csv,independent_lean,Unique retained question Q4 at column 8; another occurrence was removed; verify question wording,0
+omnibus_fall_2015.csv,independent_lean,Question ID matched dynamically to column 8,0
+omnibus_fall_2015.csv,gender,Question ID matched dynamically to column 72,0
+omnibus_fall_2015.csv,race,Question ID matched dynamically to column 70,0
+omnibus_fall_2015.csv,knowledge_pres_terms,Question ID matched dynamically to column 57,0
+omnibus_fall_2015.csv,knowledge_deficit,Question ID matched dynamically to column 58,0
+omnibus_fall_2015.csv,knowledge_senate_term,Question ID matched dynamically to column 59,0
+omnibus_fall_2015.csv,knowledge_medicare,Question ID matched dynamically to column 60,0
+omnibus_fall_2015.csv,knowledge_spending,Question ID matched dynamically to column 61,0
+omnibus_fall_2015.csv,knowledge_vp,Question ID matched dynamically to column 62,0
+omnibus_fall_2015.csv,knowledge_pm,Question ID matched dynamically to column 63,0
+omnibus_fall_2015.csv,knowledge_cj,Question ID matched dynamically to column 64,0
+omnibus_fall_2015.csv,knowledge_speaker,Question ID matched dynamically to column 65,0
+omnibus_fall_2015.csv,campus_org,Question ID matched dynamically to column 40,0
+omnibus_fall_2015.csv,campaign,Question ID matched dynamically to column 39,0
+omnibus_fall_2015.csv,income,Question ID matched dynamically to column 75,0
+omnibus_fall_2016.csv,ideology,Question ID matched dynamically to column 203,0
+omnibus_fall_2016.csv,party,Question removed or unavailable,0
+omnibus_fall_2016.csv,dem_strength,Question removed or unavailable,0
+omnibus_fall_2016.csv,rep_strength,Question removed or unavailable,0
+omnibus_fall_2016.csv,independent_lean,Question removed or unavailable,0
+omnibus_fall_2016.csv,gender,Question ID matched dynamically to column 201,0
+omnibus_fall_2016.csv,race,Question ID matched dynamically to column 199,0
+omnibus_fall_2016.csv,knowledge_pres_terms,Question ID matched dynamically to column 190,0
+omnibus_fall_2016.csv,knowledge_deficit,Question ID matched dynamically to column 191,0
+omnibus_fall_2016.csv,knowledge_senate_term,Question ID matched dynamically to column 192,0
+omnibus_fall_2016.csv,knowledge_medicare,Question ID matched dynamically to column 193,0
+omnibus_fall_2016.csv,knowledge_spending,Question ID matched dynamically to column 194,0
+omnibus_fall_2016.csv,knowledge_vp,Question ID matched dynamically to column 195,0
+omnibus_fall_2016.csv,knowledge_pm,Question ID matched dynamically to column 196,0
+omnibus_fall_2016.csv,knowledge_cj,Question ID matched dynamically to column 197,0
+omnibus_fall_2016.csv,knowledge_speaker,Question ID matched dynamically to column 198,0
+omnibus_fall_2016.csv,campus_org,Question ID matched dynamically to column 187,0
+omnibus_fall_2016.csv,campaign,Question ID matched dynamically to column 186,0
+omnibus_fall_2016.csv,income,Question ID matched dynamically to column 209,0
+omnibus_2017.csv,,Dataset not uploaded yet; skipped,0
+omnibus_fall_2017.csv,ideology,Question ID matched dynamically to column 222,0
+omnibus_fall_2017.csv,party,Question ID matched dynamically to column 1,0
+omnibus_fall_2017.csv,dem_strength,Question ID matched dynamically to column 2,0
+omnibus_fall_2017.csv,rep_strength,Question ID matched dynamically to column 2,0
+omnibus_fall_2017.csv,independent_lean,Question ID matched dynamically to column 3,0
+omnibus_fall_2017.csv,gender,Question ID matched dynamically to column 220,0
+omnibus_fall_2017.csv,race,Unique retained question Q116 at column 218; another occurrence was removed; verify question wording,0
+omnibus_fall_2017.csv,race,Question ID matched dynamically to column 218,0
+omnibus_fall_2017.csv,knowledge_pres_terms,Question ID matched dynamically to column 209,0
+omnibus_fall_2017.csv,knowledge_deficit,Question ID matched dynamically to column 210,0
+omnibus_fall_2017.csv,knowledge_senate_term,Question ID matched dynamically to column 211,0
+omnibus_fall_2017.csv,knowledge_medicare,Question ID matched dynamically to column 212,0
+omnibus_fall_2017.csv,knowledge_spending,Question ID matched dynamically to column 213,0
+omnibus_fall_2017.csv,knowledge_vp,Question ID matched dynamically to column 214,0
+omnibus_fall_2017.csv,knowledge_pm,Question ID matched dynamically to column 215,0
+omnibus_fall_2017.csv,knowledge_cj,Question ID matched dynamically to column 216,0
+omnibus_fall_2017.csv,knowledge_speaker,Question ID matched dynamically to column 217,0
+omnibus_fall_2017.csv,campus_org,Question ID matched dynamically to column 207,0
+omnibus_fall_2017.csv,campaign,Question ID matched dynamically to column 206,0
+omnibus_fall_2017.csv,income,Question ID matched dynamically to column 223,0
+omnibus_fall_2019.csv,ideology,Question ID matched dynamically to column 24,0
+omnibus_fall_2019.csv,party,Question ID matched dynamically to column 1,0
+omnibus_fall_2019.csv,dem_strength,Question ID matched dynamically to column 2,0
+omnibus_fall_2019.csv,rep_strength,Question ID matched dynamically to column 2,0
+omnibus_fall_2019.csv,independent_lean,Question ID matched dynamically to column 3,0
+omnibus_fall_2019.csv,gender,Question ID matched dynamically to column 21,0
+omnibus_fall_2019.csv,race,Question ID matched dynamically to column 19,0
+omnibus_fall_2019.csv,knowledge_pres_terms,Question ID matched dynamically to column 10,0
+omnibus_fall_2019.csv,knowledge_deficit,Question ID matched dynamically to column 11,0
+omnibus_fall_2019.csv,knowledge_senate_term,Question ID matched dynamically to column 12,0
+omnibus_fall_2019.csv,knowledge_medicare,Question ID matched dynamically to column 13,0
+omnibus_fall_2019.csv,knowledge_spending,Question ID matched dynamically to column 14,0
+omnibus_fall_2019.csv,knowledge_vp,Question ID matched dynamically to column 15,0
+omnibus_fall_2019.csv,knowledge_pm,Question ID matched dynamically to column 16,0
+omnibus_fall_2019.csv,knowledge_cj,Question ID matched dynamically to column 17,0
+omnibus_fall_2019.csv,knowledge_speaker,Question ID matched dynamically to column 18,0
+omnibus_fall_2019.csv,campus_org,Question ID matched dynamically to column 8,0
+omnibus_fall_2019.csv,campaign,Question ID matched dynamically to column 7,0
+omnibus_fall_2019.csv,income,Question ID matched dynamically to column 25,0
+omnibus_2020.csv,ideology,Question ID matched dynamically to column 25,0
+omnibus_2020.csv,party,Question ID matched dynamically to column 1,0
+omnibus_2020.csv,dem_strength,Question ID matched dynamically to column 2,0
+omnibus_2020.csv,rep_strength,Question ID matched dynamically to column 2,0
+omnibus_2020.csv,independent_lean,Question ID matched dynamically to column 3,0
+omnibus_2020.csv,gender,Question removed or unavailable,0
+omnibus_2020.csv,race,Question removed or unavailable,0
+omnibus_2020.csv,knowledge_pres_terms,Question ID matched dynamically to column 10,0
+omnibus_2020.csv,knowledge_deficit,Question ID matched dynamically to column 11,0
+omnibus_2020.csv,knowledge_senate_term,Question ID matched dynamically to column 12,0
+omnibus_2020.csv,knowledge_medicare,Question ID matched dynamically to column 13,0
+omnibus_2020.csv,knowledge_spending,Question ID matched dynamically to column 14,0
+omnibus_2020.csv,knowledge_vp,Question ID matched dynamically to column 15,0
+omnibus_2020.csv,knowledge_pm,Question ID matched dynamically to column 16,0
+omnibus_2020.csv,knowledge_cj,Question ID matched dynamically to column 17,0
+omnibus_2020.csv,knowledge_speaker,Question ID matched dynamically to column 18,0
+omnibus_2020.csv,campus_org,Question ID matched dynamically to column 8,0
+omnibus_2020.csv,campaign,Question ID matched dynamically to column 7,0
+omnibus_2020.csv,income,Question ID matched dynamically to column 26,0
+omnibus_2021.csv,ideology,"Ambiguous question Q32; candidate cleaned columns [24, 133]; skipped",0
+omnibus_2021.csv,party,Question ID matched dynamically to column 1,0
+omnibus_2021.csv,dem_strength,Question ID matched dynamically to column 2,0
+omnibus_2021.csv,rep_strength,Question ID matched dynamically to column 2,0
+omnibus_2021.csv,independent_lean,Question ID matched dynamically to column 3,0
+omnibus_2021.csv,gender,Question ID matched dynamically to column 21,0
+omnibus_2021.csv,race,Question ID matched dynamically to column 19,0
+omnibus_2021.csv,knowledge_pres_terms,Question ID matched dynamically to column 10,0
+omnibus_2021.csv,knowledge_deficit,Question ID matched dynamically to column 11,0
+omnibus_2021.csv,knowledge_senate_term,Question ID matched dynamically to column 12,0
+omnibus_2021.csv,knowledge_medicare,Question ID matched dynamically to column 13,0
+omnibus_2021.csv,knowledge_spending,Question ID matched dynamically to column 14,0
+omnibus_2021.csv,knowledge_vp,Question ID matched dynamically to column 15,0
+omnibus_2021.csv,knowledge_pm,Question ID matched dynamically to column 16,0
+omnibus_2021.csv,knowledge_cj,Question ID matched dynamically to column 17,0
+omnibus_2021.csv,knowledge_speaker,Question ID matched dynamically to column 18,0
+omnibus_2021.csv,campus_org,Question ID matched dynamically to column 8,0
+omnibus_2021.csv,campaign,Question ID matched dynamically to column 7,0
+omnibus_2021.csv,income,"Ambiguous question Q33; candidate cleaned columns [25, 136]; skipped",0
+omnibus_fall_2025.csv,ideology,Question ID matched dynamically to column 5,0
+omnibus_fall_2025.csv,party,Question ID matched dynamically to column 1,0
+omnibus_fall_2025.csv,dem_strength,"Ambiguous question party strength; candidate cleaned columns [2, 3]; skipped",0
+omnibus_fall_2025.csv,rep_strength,"Ambiguous question party strength; candidate cleaned columns [2, 3]; skipped",0
+omnibus_fall_2025.csv,independent_lean,Question ID matched dynamically to column 4,0
+omnibus_fall_2025.csv,gender,Question ID matched dynamically to column 35,0
+omnibus_fall_2025.csv,race,Question ID matched dynamically to column 33,0
+omnibus_fall_2025.csv,knowledge_pres_terms,Question ID matched dynamically to column 15,0
+omnibus_fall_2025.csv,knowledge_deficit,Question ID matched dynamically to column 16,0
+omnibus_fall_2025.csv,knowledge_senate_term,Question ID matched dynamically to column 17,0
+omnibus_fall_2025.csv,knowledge_medicare,Question ID matched dynamically to column 18,0
+omnibus_fall_2025.csv,knowledge_spending,Question ID matched dynamically to column 19,0
+omnibus_fall_2025.csv,knowledge_vp,Question ID matched dynamically to column 20,0
+omnibus_fall_2025.csv,knowledge_pm,Question ID matched dynamically to column 21,0
+omnibus_fall_2025.csv,knowledge_cj,Question ID matched dynamically to column 22,0
+omnibus_fall_2025.csv,knowledge_speaker,Question ID matched dynamically to column 23,0
+omnibus_fall_2025.csv,campus_org,Question ID matched dynamically to column 13,0
+omnibus_fall_2025.csv,campaign_2020,Question ID matched dynamically to column 10,0
+omnibus_fall_2025.csv,campaign_2022,Question ID matched dynamically to column 11,0
+omnibus_fall_2025.csv,campaign_2024,Question ID matched dynamically to column 12,0
+omnibus_fall_2025.csv,income,Question ID matched dynamically to column 38,0
+omnibus_spring_2026.csv,,Dataset not uploaded yet; skipped,0
+omnibus_2026.csv,,Uploaded dataset has no codebook mapping,0
